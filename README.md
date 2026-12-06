@@ -251,6 +251,7 @@ Better Problem Solving → Better Engineer
 | [0033-search-in-rotated-sorted-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0053-maximum-subarray) |
+| [0074-search-a-2d-matrix](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -409,6 +410,7 @@ Better Problem Solving → Better Engineer
 | [0033-search-in-rotated-sorted-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -513,6 +515,7 @@ Better Problem Solving → Better Engineer
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0074-search-a-2d-matrix) |
 | [1672-richest-customer-wealth](https://github.com/deshpandechinmay-07/DSA-files/tree/master/1672-richest-customer-wealth) |
 ## Queue
 |  |
