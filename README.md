@@ -251,6 +251,7 @@ Better Problem Solving → Better Engineer
 | [0027-remove-element](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0075-sort-colors) |
@@ -320,6 +321,7 @@ Better Problem Solving → Better Engineer
 | [0015-3sum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0088-merge-sorted-array) |
@@ -397,6 +399,7 @@ Better Problem Solving → Better Engineer
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Divide and Conquer
@@ -514,6 +517,7 @@ Better Problem Solving → Better Engineer
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -548,4 +552,8 @@ Better Problem Solving → Better Engineer
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0204-count-primes) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
