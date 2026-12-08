@@ -306,6 +306,7 @@ Better Problem Solving → Better Engineer
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/deshpandechinmay-07/DSA-files/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/deshpandechinmay-07/DSA-files/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/deshpandechinmay-07/DSA-files/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## Prefix Sum
@@ -367,6 +368,7 @@ Better Problem Solving → Better Engineer
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/deshpandechinmay-07/DSA-files/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/deshpandechinmay-07/DSA-files/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -471,6 +473,7 @@ Better Problem Solving → Better Engineer
 | [0560-subarray-sum-equals-k](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0560-subarray-sum-equals-k) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/deshpandechinmay-07/DSA-files/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/deshpandechinmay-07/DSA-files/tree/master/1748-sum-of-unique-elements) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sliding Window
 |  |
 | ------- |
