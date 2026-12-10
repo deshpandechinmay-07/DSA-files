@@ -285,6 +285,7 @@ Better Problem Solving → Better Engineer
 | [0349-intersection-of-two-arrays](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0643-maximum-average-subarray-i) |
@@ -473,6 +474,7 @@ Better Problem Solving → Better Engineer
 | [0349-intersection-of-two-arrays](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0560-subarray-sum-equals-k) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/deshpandechinmay-07/DSA-files/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/deshpandechinmay-07/DSA-files/tree/master/1748-sum-of-unique-elements) |
@@ -528,6 +530,7 @@ Better Problem Solving → Better Engineer
 | ------- |
 | [0020-valid-parentheses](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -566,6 +569,7 @@ Better Problem Solving → Better Engineer
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0496-next-greater-element-i) |
 ## String Matching
 |  |
 | ------- |
