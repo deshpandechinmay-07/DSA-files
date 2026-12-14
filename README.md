@@ -342,6 +342,7 @@ Better Problem Solving → Better Engineer
 | [0349-intersection-of-two-arrays](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0658-find-k-closest-elements) |
+| [0876-middle-of-the-linked-list](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0977-squares-of-a-sorted-array) |
@@ -590,4 +591,8 @@ Better Problem Solving → Better Engineer
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0014-longest-common-prefix) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
