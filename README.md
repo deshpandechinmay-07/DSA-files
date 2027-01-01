@@ -279,6 +279,7 @@ Better Problem Solving → Better Engineer
 | [0219-contains-duplicate-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0283-move-zeroes) |
@@ -488,6 +489,7 @@ Better Problem Solving → Better Engineer
 | [0003-longest-substring-without-repeating-characters](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0643-maximum-average-subarray-i](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0658-find-k-closest-elements) |
@@ -519,6 +521,7 @@ Better Problem Solving → Better Engineer
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0239-sliding-window-maximum) |
 | [0658-find-k-closest-elements](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0658-find-k-closest-elements) |
 ## Quickselect
 |  |
@@ -548,6 +551,7 @@ Better Problem Solving → Better Engineer
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0387-first-unique-character-in-a-string) |
 ## Enumeration
 |  |
@@ -598,4 +602,12 @@ Better Problem Solving → Better Engineer
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0876-middle-of-the-linked-list) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
