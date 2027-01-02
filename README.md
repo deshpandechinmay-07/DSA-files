@@ -537,6 +537,7 @@ Better Problem Solving → Better Engineer
 | ------- |
 | [0020-valid-parentheses](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0042-trapping-rain-water) |
+| [0232-implement-queue-using-stacks](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
@@ -551,6 +552,7 @@ Better Problem Solving → Better Engineer
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0387-first-unique-character-in-a-string) |
 ## Enumeration
@@ -610,4 +612,8 @@ Better Problem Solving → Better Engineer
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0239-sliding-window-maximum) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/deshpandechinmay-07/DSA-files/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
